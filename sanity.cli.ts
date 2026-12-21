@@ -5,7 +5,8 @@ export default defineCliConfig({
     projectId: 'x4fnelpw',
     dataset: 'dev'
   },
-  studioHost: 'algherocms',
+  // PR builds deploy to a separate host so the owner's production Studio is never replaced.
+  studioHost: process.env.SANITY_STUDIO_HOSTNAME || 'algherocms',
   deployment: {
     /**
      * Enable auto-updates for studios.

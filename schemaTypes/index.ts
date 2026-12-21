@@ -4,7 +4,8 @@ import {hero} from './hero'
 import {homeSection} from './homeSection'
 import {mediaImage} from './mediaImage'
 import {miniGallery} from './miniGallery'
-import {pricingConfig} from './pricingConfig'
+import {homePage} from './homePage'
+import {dateBlock, pricePeriod, pricingConfig} from './pricingConfig'
 
 import {locationImageSet, locationPage} from './locationPage'
 import {pricingPromotion} from './pricingPromotion'
@@ -22,7 +23,10 @@ export const schemaTypes = [
   pricingPromotion,
 
   pricingRange,
+  pricePeriod,
+  dateBlock,
   pricingConfig,
+  homePage,
   villaRoomImages,
   villaExteriorImage,
   villaPage,
