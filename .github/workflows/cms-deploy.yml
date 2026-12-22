@@ -32,6 +32,9 @@ jobs:
         env:
           SANITY_AUTH_TOKEN: ${{ secrets.SANITY_AUTH_TOKEN }}
           SANITY_STUDIO_DATASET: dev
+          SANITY_STUDIO_HOSTNAME: algherocms-dev
+          # Site the dev Studio's "Kalendarz" reads availability from (a preview deploy).
+          SANITY_STUDIO_SITE_URL: ${{ vars.DEV_SITE_URL }}
         run: npx sanity deploy --no-build
         if: github.event_name == 'pull_request'
 
