@@ -91,8 +91,7 @@ export function priceStay(
 
     const last = segments.at(-1)
     const sameSegment =
-      last &&
-      last.label === night.period.label &&
+      last?.label === night.period.label &&
       last.pricePerNight === night.price &&
       last.isPromotion === Boolean(night.originalPrice)
     if (sameSegment) {
